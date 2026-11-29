@@ -1,0 +1,7 @@
+{
+  "versionCode": 18000,
+  "versionName": "1.0.0",
+  "apkUrl": "./%E6%95%B4%E6%9C%AC%E9%98%85%E8%AF%BB.apk",
+  "sha256": "85b653ded961f24a84491dbb751d57eff58eb216d0e4f491c460906b22d08e37",
+  "notes": "启用独立应用图标和软件内更新。"
+}
